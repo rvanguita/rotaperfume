@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 532" role="img" aria-label="Diagrama de arquitetura do projeto Rota do Perfume: fluxo medalhao bronze, silver, gold com os consumidores, a esteira das 17 tarefas do rota pipeline, a analise de previsao fora do make check e o loop de realimentacao das ligacoes">
+<rect x="6" y="6" width="988" height="520" rx="16" fill="#f7f4ef" stroke="#ddd4da" stroke-width="1.5" opacity="1"/>
+<text x="30" y="40" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#2b2530" text-anchor="start">Arquitetura — Rota do Perfume</text>
+<text x="30" y="60" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="normal" fill="#6a6068" text-anchor="start">Execução 100% local · sem nuvem · DuckDB + MLflow · Streamlit :8501 · Ollama :11434 (opcional)</text>
+<rect x="24" y="84" width="952" height="200" rx="14" fill="none" stroke="#1b7a5a" stroke-width="1.8" stroke-dasharray="6 5" opacity="1"/>
+<text x="38" y="104" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" fill="#1b7a5a" text-anchor="start" letter-spacing="1.5">TUDO LOCAL</text>
+<text x="38" y="270" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="11" font-weight="normal" fill="#1b7a5a" text-anchor="start">var/lakehouse_rotaperfume.duckdb   ·   MLflow   ·   Streamlit</text>
+<rect x="40" y="114" width="120" height="122" rx="12" fill="#eeeae4" stroke="#c3b9c0" stroke-width="2" opacity="1"/>
+<text x="100.0" y="140" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#2b2530" text-anchor="middle">CSV de origem</text>
+<text x="100.0" y="162" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#6a6068" text-anchor="middle">data/crm/</text>
+<text x="100.0" y="179" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#6a6068" text-anchor="middle">data/erp/</text>
+<text x="100.0" y="196" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#6a6068" text-anchor="middle">10 arquivos</text>
+<rect x="192" y="114" width="138" height="122" rx="12" fill="#f3e3d6" stroke="#b06f3a" stroke-width="2" opacity="1"/>
+<text x="261.0" y="140" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#8a5326" text-anchor="middle">Bronze</text>
+<text x="261.0" y="162" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#6a6068" text-anchor="middle">cópia crua,</text>
+<text x="261.0" y="179" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#6a6068" text-anchor="middle">sem limpeza</text>
+<rect x="362" y="114" width="168" height="122" rx="12" fill="#e9edf1" stroke="#7f8b98" stroke-width="2" opacity="1"/>
+<text x="446.0" y="140" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#54606b" text-anchor="middle">Silver</text>
+<text x="446.0" y="162" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#6a6068" text-anchor="middle">contratos · tipagem</text>
+<text x="446.0" y="179" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#6a6068" text-anchor="middle">dedup por CNPJ</text>
+<rect x="562" y="114" width="200" height="122" rx="12" fill="#f6ecd3" stroke="#c79a3e" stroke-width="2" opacity="1"/>
+<text x="662.0" y="140" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#87671c" text-anchor="middle">Gold</text>
+<text x="662.0" y="162" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#6a6068" text-anchor="middle">dimensões · fato_vendas</text>
+<text x="662.0" y="179" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#6a6068" text-anchor="middle">marts · views</text>
+<text x="662.0" y="196" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#6a6068" text-anchor="middle">métricas de negócio</text>
+<text x="662.0" y="214" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#87671c" text-anchor="middle">+ forecast_faturamento</text>
+<line x1="160" y1="175.0" x2="182" y2="175.0" stroke="#9a9098" stroke-width="2" stroke-linecap="round"/>
+<path d="M182 170.0 L190 175.0 L182 180.0 Z" fill="#9a9098"/>
+<line x1="330" y1="175.0" x2="352" y2="175.0" stroke="#9a9098" stroke-width="2" stroke-linecap="round"/>
+<path d="M352 170.0 L360 175.0 L352 180.0 Z" fill="#9a9098"/>
+<line x1="530" y1="175.0" x2="552" y2="175.0" stroke="#9a9098" stroke-width="2" stroke-linecap="round"/>
+<path d="M552 170.0 L560 175.0 L552 180.0 Z" fill="#9a9098"/>
+<line x1="762" y1="175.0" x2="784" y2="175.0" stroke="#9a9098" stroke-width="2" stroke-linecap="round"/>
+<path d="M784 170.0 L792 175.0 L784 180.0 Z" fill="#9a9098"/>
+<rect x="794" y="88.0" width="178" height="30" rx="8" fill="#f0e3ee" stroke="#9c6b90" stroke-width="1.5" opacity="1"/>
+<text x="883.0" y="107.0" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="normal" fill="#6b2d5c" text-anchor="middle">Dashboard Streamlit</text>
+<rect x="794" y="124.0" width="178" height="30" rx="8" fill="#f0e3ee" stroke="#9c6b90" stroke-width="1.5" opacity="1"/>
+<text x="883.0" y="143.0" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="normal" fill="#6b2d5c" text-anchor="middle">Modelo de propensão + Fila semanal</text>
+<rect x="794" y="160.0" width="178" height="30" rx="8" fill="#f0e3ee" stroke="#9c6b90" stroke-width="1.5" opacity="1"/>
+<text x="883.0" y="179.0" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="normal" fill="#6b2d5c" text-anchor="middle">Previsão de faturamento</text>
+<rect x="794" y="196.0" width="178" height="30" rx="8" fill="#f0e3ee" stroke="#9c6b90" stroke-width="1.5" opacity="1"/>
+<text x="883.0" y="215.0" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="normal" fill="#6b2d5c" text-anchor="middle">Assistente curado (SQL visível)</text>
+<rect x="794" y="232.0" width="178" height="30" rx="8" fill="#f0e3ee" stroke="#9c6b90" stroke-width="1.5" opacity="1"/>
+<text x="883.0" y="251.0" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="normal" fill="#6b2d5c" text-anchor="middle">Write-back de ligações</text>
+<text x="883.0" y="79.0" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10" font-weight="normal" fill="#6a6068" text-anchor="middle" letter-spacing="1">consumidores</text>
+<text x="30" y="316" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#2b2530" text-anchor="start">rota pipeline</text>
+<text x="154" y="316" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="normal" fill="#6a6068" text-anchor="start">—  17 tarefas, nesta ordem</text>
+<text x="360" y="316" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#8a5326" text-anchor="start">·  rota forecast-analysis roda fora do make check  →  docs/forecast-analysis.{md,html,json}</text>
+<rect x="26.0" y="330" width="175.2" height="148" rx="10" fill="#eef4fb" stroke="#9dc0e6" stroke-width="1.5" opacity="1"/>
+<text x="113.6" y="350" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#2a5f95" text-anchor="middle">Bronze</text>
+<line x1="38.0" y1="358" x2="189.2" y2="358" stroke="#cfe0f2" stroke-width="1"/>
+<text x="113.6" y="376" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">raw_conferencia</text>
+<text x="113.6" y="392" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">bronze_ingestao</text>
+<line x1="203.2" y1="404.0" x2="209.2" y2="404.0" stroke="#9dc0e6" stroke-width="2" stroke-linecap="round"/>
+<path d="M209.2 399.0 L217.2 404.0 L209.2 409.0 Z" fill="#9dc0e6"/>
+<rect x="219.2" y="330" width="175.2" height="148" rx="10" fill="#eef4fb" stroke="#9dc0e6" stroke-width="1.5" opacity="1"/>
+<text x="306.79999999999995" y="350" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#2a5f95" text-anchor="middle">Silver</text>
+<line x1="231.2" y1="358" x2="382.4" y2="358" stroke="#cfe0f2" stroke-width="1"/>
+<text x="306.79999999999995" y="376" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">silver_clientes</text>
+<text x="306.79999999999995" y="392" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">silver_pedidos</text>
+<text x="306.79999999999995" y="408" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">silver_itens_produtos</text>
+<text x="306.79999999999995" y="424" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">silver_crm_financeiro</text>
+<line x1="396.4" y1="404.0" x2="402.4" y2="404.0" stroke="#9dc0e6" stroke-width="2" stroke-linecap="round"/>
+<path d="M402.4 399.0 L410.4 404.0 L402.4 409.0 Z" fill="#9dc0e6"/>
+<rect x="412.4" y="330" width="175.2" height="148" rx="10" fill="#eef4fb" stroke="#9dc0e6" stroke-width="1.5" opacity="1"/>
+<text x="500.0" y="350" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#2a5f95" text-anchor="middle">Gold + previsão</text>
+<line x1="424.4" y1="358" x2="575.5999999999999" y2="358" stroke="#cfe0f2" stroke-width="1"/>
+<text x="500.0" y="376" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">gold_dimensoes</text>
+<text x="500.0" y="392" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">gold_fato_vendas</text>
+<text x="500.0" y="408" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">gold_marts</text>
+<text x="500.0" y="424" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">testes</text>
+<text x="500.0" y="440" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">metricas_de_negocio</text>
+<text x="500.0" y="456" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">forecast_faturamento</text>
+<line x1="589.5999999999999" y1="404.0" x2="595.5999999999999" y2="404.0" stroke="#9dc0e6" stroke-width="2" stroke-linecap="round"/>
+<path d="M595.5999999999999 399.0 L603.5999999999999 404.0 L595.5999999999999 409.0 Z" fill="#9dc0e6"/>
+<rect x="605.5999999999999" y="330" width="175.2" height="148" rx="10" fill="#eef4fb" stroke="#9dc0e6" stroke-width="1.5" opacity="1"/>
+<text x="693.1999999999999" y="350" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#2a5f95" text-anchor="middle">ML + fila</text>
+<line x1="617.5999999999999" y1="358" x2="768.8" y2="358" stroke="#cfe0f2" stroke-width="1"/>
+<text x="693.1999999999999" y="376" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">ml_features</text>
+<text x="693.1999999999999" y="392" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">ml_modelo</text>
+<text x="693.1999999999999" y="408" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">ml_fila</text>
+<text x="693.1999999999999" y="424" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">gold_retorno_ligacao</text>
+<text x="693.1999999999999" y="442" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="normal" fill="#6a6068" text-anchor="middle">↺ vira treino no próximo ciclo</text>
+<line x1="782.8" y1="404.0" x2="788.8" y2="404.0" stroke="#9dc0e6" stroke-width="2" stroke-linecap="round"/>
+<path d="M788.8 399.0 L796.8 404.0 L788.8 409.0 Z" fill="#9dc0e6"/>
+<rect x="798.8" y="330" width="175.2" height="148" rx="10" fill="#eef4fb" stroke="#9dc0e6" stroke-width="1.5" opacity="1"/>
+<text x="886.4" y="350" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#2a5f95" text-anchor="middle">Auditoria</text>
+<line x1="810.8" y1="358" x2="962.0" y2="358" stroke="#cfe0f2" stroke-width="1"/>
+<text x="886.4" y="376" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">auditoria_de_metadado</text>
+<text x="886.4" y="408" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="normal" fill="#6a6068" text-anchor="middle">falha se faltar</text>
+<text x="886.4" y="424" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="normal" fill="#6a6068" text-anchor="middle">COMMENT em objeto</text>
+<text x="886.4" y="440" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="normal" fill="#6a6068" text-anchor="middle">ou coluna gold</text>
+<text x="500.0" y="504" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#6a6068" text-anchor="middle">make check  =  pipeline  →  validação  →  testes (pytest)  →  lint (ruff)   ·   CI: GitHub Actions</text>
+</svg>

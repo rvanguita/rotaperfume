@@ -1,0 +1,2238 @@
+{
+  "gerado_em": "2026-09-07T11:44:32Z",
+  "referencia": "2026-08-31",
+  "resumo": {
+    "modelo": "decomposition_linear_trend",
+    "nome_modelo": "Decomposição clássica + tendência linear",
+    "meses": 3,
+    "previsao_total": 17639227.021061696,
+    "wape": 9.798609023982257,
+    "mase": 0.721886040401354,
+    "cobertura_80": 75.75757575757575
+  },
+  "historia": [
+    {
+      "mes": "2024-09-01",
+      "receita": 6041869.55
+    },
+    {
+      "mes": "2024-10-01",
+      "receita": 4589878.21
+    },
+    {
+      "mes": "2024-11-01",
+      "receita": 5186834.51
+    },
+    {
+      "mes": "2024-12-01",
+      "receita": 2674440.99
+    },
+    {
+      "mes": "2025-01-01",
+      "receita": 2348125.39
+    },
+    {
+      "mes": "2025-02-01",
+      "receita": 2445912.48
+    },
+    {
+      "mes": "2025-03-01",
+      "receita": 3875881.79
+    },
+    {
+      "mes": "2025-04-01",
+      "receita": 6242442.57
+    },
+    {
+      "mes": "2025-05-01",
+      "receita": 4096394.77
+    },
+    {
+      "mes": "2025-06-01",
+      "receita": 5299000.47
+    },
+    {
+      "mes": "2025-07-01",
+      "receita": 3404663.97
+    },
+    {
+      "mes": "2025-08-01",
+      "receita": 3549829.4
+    },
+    {
+      "mes": "2025-09-01",
+      "receita": 4061587.27
+    },
+    {
+      "mes": "2025-10-01",
+      "receita": 7015776.84
+    },
+    {
+      "mes": "2025-11-01",
+      "receita": 5118571.17
+    },
+    {
+      "mes": "2025-12-01",
+      "receita": 2966608.5
+    },
+    {
+      "mes": "2026-01-01",
+      "receita": 2464039.29
+    },
+    {
+      "mes": "2026-02-01",
+      "receita": 2847212.27
+    },
+    {
+      "mes": "2026-03-01",
+      "receita": 4118430.21
+    },
+    {
+      "mes": "2026-04-01",
+      "receita": 6170660.16
+    },
+    {
+      "mes": "2026-05-01",
+      "receita": 4277446.5
+    },
+    {
+      "mes": "2026-06-01",
+      "receita": 5837029.95
+    },
+    {
+      "mes": "2026-07-01",
+      "receita": 3911944.09
+    },
+    {
+      "mes": "2026-08-01",
+      "receita": 3759247.7
+    }
+  ],
+  "forecast": [
+    {
+      "mes": "2026-09-01",
+      "horizonte": 1,
+      "modelo": "decomposition_linear_trend",
+      "nome_modelo": "Decomposição clássica + tendência linear",
+      "previsao": 5604205.1716396,
+      "ano_anterior": 4061587.27,
+      "variacao_anual_pct": 37.9806661557,
+      "variacao_mensal_pct": 49.077837346,
+      "limite_inferior_80": 4881499.233137442,
+      "limite_superior_80": 6326911.110141758,
+      "limite_inferior_95": 2756616.5058441693,
+      "limite_superior_95": 8451793.83743503,
+      "largura_relativa_95": 1.0162328389,
+      "metodo_intervalo": "split_conformal_por_horizonte",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "mes": "2026-10-01",
+      "horizonte": 2,
+      "modelo": "decomposition_linear_trend",
+      "nome_modelo": "Decomposição clássica + tendência linear",
+      "previsao": 6347885.754943396,
+      "ano_anterior": 7015776.84,
+      "variacao_anual_pct": -9.5198450619,
+      "variacao_mensal_pct": 13.2700456269,
+      "limite_inferior_80": 5570143.731259465,
+      "limite_superior_80": 7125627.778627327,
+      "limite_inferior_95": 3030702.0798618114,
+      "limite_superior_95": 9665069.430024981,
+      "largura_relativa_95": 1.045130238,
+      "metodo_intervalo": "split_conformal_por_horizonte",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "mes": "2026-11-01",
+      "horizonte": 3,
+      "modelo": "decomposition_linear_trend",
+      "nome_modelo": "Decomposição clássica + tendência linear",
+      "previsao": 5687136.094478699,
+      "ano_anterior": 5118571.17,
+      "variacao_anual_pct": 11.1078835401,
+      "variacao_mensal_pct": -10.4089721519,
+      "limite_inferior_80": 4992866.507337186,
+      "limite_superior_80": 6381405.681620213,
+      "limite_inferior_95": 4207467.465830681,
+      "limite_superior_95": 7166804.723126718,
+      "largura_relativa_95": 0.5203563284,
+      "metodo_intervalo": "split_conformal_por_horizonte",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    }
+  ],
+  "leaderboard": [
+    {
+      "modelo": "decomposition_linear_trend",
+      "nome_modelo": "Decomposição clássica + tendência linear",
+      "familia": "Decomposição",
+      "parametros": 3,
+      "observacoes_backtest": 33,
+      "mae": 423141.6785422328,
+      "rmse": 845672.0321020039,
+      "mape": 8.1455182015,
+      "smape": 9.1950130441,
+      "wape": 9.798609024,
+      "mase": 0.7218860404,
+      "vies_pct": -6.9797613799,
+      "cobertura_80_pct": 75.7575757576,
+      "cobertura_95_pct": 90.9090909091,
+      "largura_relativa_media": 0.2119682598,
+      "passou_guardrails": true,
+      "selecionado": true,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "seasonal_naive_12m",
+      "nome_modelo": "Ingênuo sazonal (12 meses)",
+      "familia": "Ingênuo",
+      "parametros": 1,
+      "observacoes_backtest": 33,
+      "mae": 445919.5315151515,
+      "rmse": 749692.1639707012,
+      "mape": 9.8478105957,
+      "smape": 10.3099629163,
+      "wape": 10.3260713067,
+      "mase": 0.7607453987,
+      "vies_pct": -6.9572200827,
+      "cobertura_80_pct": 72.7272727273,
+      "cobertura_95_pct": 84.8484848485,
+      "largura_relativa_media": 0.2463529346,
+      "passou_guardrails": true,
+      "selecionado": false,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "ensemble_median",
+      "nome_modelo": "Ensemble por mediana (subconjunto robusto)",
+      "familia": "Ensemble",
+      "parametros": 0,
+      "observacoes_backtest": 33,
+      "mae": 455827.3046952503,
+      "rmse": 906331.834601095,
+      "mape": 8.7681771051,
+      "smape": 10.0341333535,
+      "wape": 10.5555036709,
+      "mase": 0.7776482081,
+      "vies_pct": -7.7085192261,
+      "cobertura_80_pct": 75.7575757576,
+      "cobertura_95_pct": 90.9090909091,
+      "largura_relativa_media": 0.2397145492,
+      "passou_guardrails": true,
+      "selecionado": false,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "theta",
+      "nome_modelo": "Método Theta",
+      "familia": "Theta",
+      "parametros": 3,
+      "observacoes_backtest": 33,
+      "mae": 475563.9245840135,
+      "rmse": 928318.7403153955,
+      "mape": 9.1816680763,
+      "smape": 10.5123498302,
+      "wape": 11.0125407144,
+      "mase": 0.8113191772,
+      "vies_pct": -7.8595163454,
+      "cobertura_80_pct": 75.7575757576,
+      "cobertura_95_pct": 90.9090909091,
+      "largura_relativa_media": 0.2655380606,
+      "passou_guardrails": true,
+      "selecionado": false,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "seasonal_naive_growth",
+      "nome_modelo": "Ingênuo sazonal com crescimento",
+      "familia": "Ingênuo",
+      "parametros": 2,
+      "observacoes_backtest": 33,
+      "mae": 500917.6495906193,
+      "rmse": 971744.9877319209,
+      "mape": 10.1505644764,
+      "smape": 11.2101477712,
+      "wape": 11.5996519616,
+      "mase": 0.8545730118,
+      "vies_pct": -4.2178442207,
+      "cobertura_80_pct": 75.7575757576,
+      "cobertura_95_pct": 87.8787878788,
+      "largura_relativa_media": 0.2847562349,
+      "passou_guardrails": true,
+      "selecionado": false,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "holt_damped_deseasonalized",
+      "nome_modelo": "Holt amortecido sobre a série dessazonalizada",
+      "familia": "Suavização exponencial",
+      "parametros": 4,
+      "observacoes_backtest": 33,
+      "mae": 584583.7454744952,
+      "rmse": 1011243.7893757281,
+      "mape": 11.8374355888,
+      "smape": 13.1483029312,
+      "wape": 13.5370913672,
+      "mase": 0.9973086243,
+      "vies_pct": -6.1439861859,
+      "cobertura_80_pct": 75.7575757576,
+      "cobertura_95_pct": 90.9090909091,
+      "largura_relativa_media": 0.3521357884,
+      "passou_guardrails": true,
+      "selecionado": false,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "exog_calendar_pipeline",
+      "nome_modelo": "Ridge sobre regressores de calendário + pipeline CRM",
+      "familia": "Regressão (exógena)",
+      "parametros": 9,
+      "observacoes_backtest": 33,
+      "mae": 646464.790953135,
+      "rmse": 927019.3869349078,
+      "mape": 13.6842302388,
+      "smape": 14.7725292736,
+      "wape": 14.9700586247,
+      "mase": 1.1028786146,
+      "vies_pct": -7.2031928885,
+      "cobertura_80_pct": 75.7575757576,
+      "cobertura_95_pct": 90.9090909091,
+      "largura_relativa_media": 0.4471230408,
+      "passou_guardrails": false,
+      "selecionado": false,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "fourier_trend_k2",
+      "nome_modelo": "Tendência com dois pares anuais de Fourier",
+      "familia": "Regressão",
+      "parametros": 6,
+      "observacoes_backtest": 33,
+      "mae": 889198.5811468358,
+      "rmse": 1293770.1637787323,
+      "mape": 18.8112423467,
+      "smape": 21.5864732626,
+      "wape": 20.5909974913,
+      "mase": 1.5169860957,
+      "vies_pct": -11.3419600633,
+      "cobertura_80_pct": 78.7878787879,
+      "cobertura_95_pct": 90.9090909091,
+      "largura_relativa_media": 0.7122765355,
+      "passou_guardrails": false,
+      "selecionado": false,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "linear_trend",
+      "nome_modelo": "Tendência linear",
+      "familia": "Regressão",
+      "parametros": 2,
+      "observacoes_backtest": 33,
+      "mae": 1328370.9135592275,
+      "rmse": 1614866.13862638,
+      "mape": 33.079093678,
+      "smape": 30.9063830469,
+      "wape": 30.7608252291,
+      "mase": 2.2662206717,
+      "vies_pct": -4.0007420367,
+      "cobertura_80_pct": 72.7272727273,
+      "cobertura_95_pct": 87.8787878788,
+      "largura_relativa_media": 1.0837466167,
+      "passou_guardrails": false,
+      "selecionado": false,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "moving_average_3m",
+      "nome_modelo": "Média móvel de três meses",
+      "familia": "Suavização",
+      "parametros": 1,
+      "observacoes_backtest": 33,
+      "mae": 1632004.0146464647,
+      "rmse": 1898157.4663749598,
+      "mape": 41.4172939967,
+      "smape": 38.0248694554,
+      "wape": 37.7919975177,
+      "mase": 2.7842232893,
+      "vies_pct": -1.2779883352,
+      "cobertura_80_pct": 72.7272727273,
+      "cobertura_95_pct": 84.8484848485,
+      "largura_relativa_media": 1.3357542317,
+      "passou_guardrails": false,
+      "selecionado": false,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "naive",
+      "nome_modelo": "Último valor",
+      "familia": "Ingênuo",
+      "parametros": 1,
+      "observacoes_backtest": 33,
+      "mae": 1720778.526969697,
+      "rmse": 2082547.3380249476,
+      "mape": 43.2601909731,
+      "smape": 38.5381373848,
+      "wape": 39.8477315228,
+      "mase": 2.9356739367,
+      "vies_pct": 0.5963076035,
+      "cobertura_80_pct": 75.7575757576,
+      "cobertura_95_pct": 87.8787878788,
+      "largura_relativa_media": 1.3304103025,
+      "passou_guardrails": false,
+      "selecionado": false,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "fourier_trend",
+      "nome_modelo": "Tendência com termos de Fourier anuais",
+      "familia": "Regressão",
+      "parametros": 4,
+      "observacoes_backtest": 33,
+      "mae": 1754364.9477216448,
+      "rmse": 2365609.4441493037,
+      "mape": 38.8037461959,
+      "smape": 48.7111955014,
+      "wape": 40.6254856939,
+      "mase": 2.9929728735,
+      "vies_pct": -17.6128777056,
+      "cobertura_80_pct": 72.7272727273,
+      "cobertura_95_pct": 90.9090909091,
+      "largura_relativa_media": 1.2227680807,
+      "passou_guardrails": false,
+      "selecionado": false,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "drift",
+      "nome_modelo": "Drift",
+      "familia": "Regressão",
+      "parametros": 2,
+      "observacoes_backtest": 33,
+      "mae": 1862185.6650151717,
+      "rmse": 2256045.312191709,
+      "mape": 45.8156655942,
+      "smape": 43.1797310038,
+      "wape": 43.1222689394,
+      "mase": 3.1769166319,
+      "vies_pct": -4.4917591124,
+      "cobertura_80_pct": 75.7575757576,
+      "cobertura_95_pct": 87.8787878788,
+      "largura_relativa_media": 1.388402829,
+      "passou_guardrails": false,
+      "selecionado": false,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    }
+  ],
+  "leaderboard_horizonte": [
+    {
+      "modelo": "naive",
+      "nome_modelo": "Último valor",
+      "horizonte": 1,
+      "observacoes": 12,
+      "mae": 1437907.1016666666,
+      "rmse": 1663137.978798658,
+      "wape": 32.8360800117,
+      "mase": 2.453091049,
+      "vies_pct": -0.3985234307,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "naive",
+      "nome_modelo": "Último valor",
+      "horizonte": 2,
+      "observacoes": 11,
+      "mae": 1750890.7054545453,
+      "rmse": 2235178.4026905983,
+      "wape": 39.7215975318,
+      "mase": 2.9870457642,
+      "vies_pct": -0.1232807991,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "naive",
+      "nome_modelo": "Último valor",
+      "horizonte": 3,
+      "observacoes": 10,
+      "mae": 2027100.841,
+      "rmse": 2344622.1454664925,
+      "wape": 48.8797367238,
+      "mase": 3.4582643918,
+      "vies_pct": 2.6981906579,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "moving_average_3m",
+      "nome_modelo": "Média móvel de três meses",
+      "horizonte": 1,
+      "observacoes": 12,
+      "mae": 1431868.3238888888,
+      "rmse": 1810409.7403682023,
+      "wape": 32.6981783419,
+      "mase": 2.4427888037,
+      "vies_pct": -1.383383846,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "moving_average_3m",
+      "nome_modelo": "Média móvel de três meses",
+      "horizonte": 2,
+      "observacoes": 11,
+      "mae": 1875142.7215151517,
+      "rmse": 2062903.303558179,
+      "wape": 42.5404419971,
+      "mase": 3.1990215643,
+      "vies_pct": -2.7653502411,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "moving_average_3m",
+      "nome_modelo": "Média móvel de três meses",
+      "horizonte": 3,
+      "observacoes": 10,
+      "mae": 1604714.266,
+      "rmse": 1809883.6079077225,
+      "wape": 38.6946762847,
+      "mase": 2.7376665694,
+      "vies_pct": 0.594541707,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "drift",
+      "nome_modelo": "Drift",
+      "horizonte": 1,
+      "observacoes": 12,
+      "mae": 1496435.8499859099,
+      "rmse": 1726258.540055807,
+      "wape": 34.1726438694,
+      "mase": 2.5529419701,
+      "vies_pct": -2.8610628944,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "drift",
+      "nome_modelo": "Drift",
+      "horizonte": 2,
+      "observacoes": 11,
+      "mae": 1916955.4409334457,
+      "rmse": 2412011.1135018393,
+      "wape": 43.4890266274,
+      "mase": 3.2703546898,
+      "vies_pct": -5.0615731566,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "drift",
+      "nome_modelo": "Drift",
+      "horizonte": 3,
+      "observacoes": 10,
+      "mae": 2240838.689540185,
+      "rmse": 2611628.5834368696,
+      "wape": 54.0336242627,
+      "mase": 3.8229043623,
+      "vies_pct": -5.8918195844,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "linear_trend",
+      "nome_modelo": "Tendência linear",
+      "horizonte": 1,
+      "observacoes": 12,
+      "mae": 1227945.7013763618,
+      "rmse": 1548386.2279704101,
+      "wape": 28.0413965921,
+      "mase": 2.0948937558,
+      "vies_pct": -4.562873696,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "linear_trend",
+      "nome_modelo": "Tendência linear",
+      "horizonte": 2,
+      "observacoes": 11,
+      "mae": 1490625.933738272,
+      "rmse": 1767664.3906540095,
+      "wape": 33.8170984779,
+      "mase": 2.543030166,
+      "vies_pct": -5.8691140083,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "linear_trend",
+      "nome_modelo": "Tendência linear",
+      "horizonte": 3,
+      "observacoes": 10,
+      "mae": 1270400.6459817186,
+      "rmse": 1513808.0128615692,
+      "wape": 30.6333300511,
+      "mase": 2.1673225271,
+      "vies_pct": -1.1040106957,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "fourier_trend",
+      "nome_modelo": "Tendência com termos de Fourier anuais",
+      "horizonte": 1,
+      "observacoes": 12,
+      "mae": 1535187.6010401982,
+      "rmse": 1973134.102733756,
+      "wape": 35.0575797576,
+      "mase": 2.6190530378,
+      "vies_pct": -13.1636059772,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "fourier_trend",
+      "nome_modelo": "Tendência com termos de Fourier anuais",
+      "horizonte": 2,
+      "observacoes": 11,
+      "mae": 1904271.4869271247,
+      "rmse": 2678862.4211206823,
+      "wape": 43.2012719922,
+      "mase": 3.2487156743,
+      "vies_pct": -19.6697994779,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "fourier_trend",
+      "nome_modelo": "Tendência com termos de Fourier anuais",
+      "horizonte": 3,
+      "observacoes": 10,
+      "mae": 1852480.570613352,
+      "rmse": 2429261.710098912,
+      "wape": 44.6690962512,
+      "mase": 3.1603595955,
+      "vies_pct": -20.8456978523,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "seasonal_naive_12m",
+      "nome_modelo": "Ingênuo sazonal (12 meses)",
+      "horizonte": 1,
+      "observacoes": 12,
+      "mae": 586161.3258333333,
+      "rmse": 946855.6915703396,
+      "wape": 13.3855936677,
+      "mase": 1.0,
+      "vies_pct": -5.3156169676,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "seasonal_naive_12m",
+      "nome_modelo": "Ingênuo sazonal (12 meses)",
+      "horizonte": 2,
+      "observacoes": 11,
+      "mae": 459423.0572727274,
+      "rmse": 788376.3810070645,
+      "wape": 10.4227052671,
+      "mase": 0.7837826159,
+      "vies_pct": -9.8450417852,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "seasonal_naive_12m",
+      "nome_modelo": "Ingênuo sazonal (12 meses)",
+      "horizonte": 3,
+      "observacoes": 10,
+      "mae": 262775.5,
+      "rmse": 308533.0349236337,
+      "wape": 6.3363385766,
+      "mase": 0.4482989382,
+      "vies_pct": -5.660950431,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "seasonal_naive_growth",
+      "nome_modelo": "Ingênuo sazonal com crescimento",
+      "horizonte": 1,
+      "observacoes": 12,
+      "mae": 683810.3028062853,
+      "rmse": 1299201.4568745333,
+      "wape": 15.6155079766,
+      "mase": 1.1665906171,
+      "vies_pct": -2.4064815242,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "seasonal_naive_growth",
+      "nome_modelo": "Ingênuo sazonal com crescimento",
+      "horizonte": 2,
+      "observacoes": 11,
+      "mae": 509160.6348593993,
+      "rmse": 909140.9255820648,
+      "wape": 11.5510772625,
+      "mase": 0.8686356681,
+      "vies_pct": -8.0233767885,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "seasonal_naive_growth",
+      "nome_modelo": "Ingênuo sazonal com crescimento",
+      "horizonte": 3,
+      "observacoes": 10,
+      "mae": 272379.1819361619,
+      "rmse": 425970.8962148001,
+      "wape": 6.5679133632,
+      "mase": 0.4646829634,
+      "vies_pct": -2.0637164811,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "decomposition_linear_trend",
+      "nome_modelo": "Decomposição clássica + tendência linear",
+      "horizonte": 1,
+      "observacoes": 12,
+      "mae": 414900.8854832756,
+      "rmse": 857249.8634669045,
+      "wape": 9.4746862693,
+      "mase": 0.707827124,
+      "vies_pct": -5.9816314685,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "decomposition_linear_trend",
+      "nome_modelo": "Decomposição clássica + tendência linear",
+      "horizonte": 2,
+      "observacoes": 11,
+      "mae": 502431.3314599271,
+      "rmse": 1035921.1857483627,
+      "wape": 11.3984128612,
+      "mase": 0.8571553757,
+      "vies_pct": -8.7920814123,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "decomposition_linear_trend",
+      "nome_modelo": "Decomposição clássica + tendência linear",
+      "horizonte": 3,
+      "observacoes": 10,
+      "mae": 345812.0120035177,
+      "rmse": 545649.2883850425,
+      "wape": 8.3386084011,
+      "mase": 0.5899604712,
+      "vies_pct": -6.1255872494,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "holt_damped_deseasonalized",
+      "nome_modelo": "Holt amortecido sobre a série dessazonalizada",
+      "horizonte": 1,
+      "observacoes": 12,
+      "mae": 598784.1663785303,
+      "rmse": 1079805.8426697247,
+      "wape": 13.6738491479,
+      "mase": 1.021534755,
+      "vies_pct": -4.5061858236,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "holt_damped_deseasonalized",
+      "nome_modelo": "Holt amortecido sobre a série dessazonalizada",
+      "horizonte": 2,
+      "observacoes": 11,
+      "mae": 645874.6220913049,
+      "rmse": 1168878.3569503655,
+      "wape": 14.6526403474,
+      "mase": 1.1018717777,
+      "vies_pct": -8.5601176206,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "holt_damped_deseasonalized",
+      "nome_modelo": "Holt amortecido sobre a série dessazonalizada",
+      "horizonte": 3,
+      "observacoes": 10,
+      "mae": 500123.2761111624,
+      "rmse": 687419.1887052229,
+      "wape": 12.0595352591,
+      "mase": 0.8532177987,
+      "vies_pct": -5.3943852271,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "theta",
+      "nome_modelo": "Método Theta",
+      "horizonte": 1,
+      "observacoes": 12,
+      "mae": 478279.0673799694,
+      "rmse": 982962.6096631665,
+      "wape": 10.9219919049,
+      "mase": 0.8159512515,
+      "vies_pct": -6.7729367982,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "theta",
+      "nome_modelo": "Método Theta",
+      "horizonte": 2,
+      "observacoes": 11,
+      "mae": 558156.3354878912,
+      "rmse": 1098338.227179895,
+      "wape": 12.6626186597,
+      "mase": 0.9522230671,
+      "vies_pct": -9.8680626412,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "theta",
+      "nome_modelo": "Método Theta",
+      "horizonte": 3,
+      "observacoes": 10,
+      "mae": 381454.101234601,
+      "rmse": 597845.8146883586,
+      "wape": 9.1980505673,
+      "mase": 0.6507664092,
+      "vies_pct": -6.8879953082,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "fourier_trend_k2",
+      "nome_modelo": "Tendência com dois pares anuais de Fourier",
+      "horizonte": 1,
+      "observacoes": 12,
+      "mae": 778587.2126821795,
+      "rmse": 1176872.1775139654,
+      "wape": 17.7798356946,
+      "mase": 1.3282814447,
+      "vies_pct": -7.5598302292,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "fourier_trend_k2",
+      "nome_modelo": "Tendência com dois pares anuais de Fourier",
+      "horizonte": 2,
+      "observacoes": 11,
+      "mae": 1027586.8024186717,
+      "rmse": 1461347.3613276812,
+      "wape": 23.3123571149,
+      "mase": 1.7530784737,
+      "vies_pct": -13.5075455247,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "fourier_trend_k2",
+      "nome_modelo": "Tendência com dois pares anuais de Fourier",
+      "horizonte": 3,
+      "observacoes": 10,
+      "mae": 869705.1799054041,
+      "rmse": 1229858.7776262315,
+      "wape": 20.971310041,
+      "mase": 1.4837300613,
+      "vies_pct": -13.6023915553,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "ensemble_median",
+      "nome_modelo": "Ensemble por mediana (subconjunto robusto)",
+      "horizonte": 1,
+      "observacoes": 12,
+      "mae": 452726.0914711105,
+      "rmse": 974688.2186221095,
+      "wape": 10.3384635528,
+      "mase": 0.7723574919,
+      "vies_pct": -6.7541527349,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "ensemble_median",
+      "nome_modelo": "Ensemble por mediana (subconjunto robusto)",
+      "horizonte": 2,
+      "observacoes": 11,
+      "mae": 541471.9350103443,
+      "rmse": 1062794.0443795936,
+      "wape": 12.2841078602,
+      "mase": 0.92375923,
+      "vies_pct": -9.6939805353,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "ensemble_median",
+      "nome_modelo": "Ensemble por mediana (subconjunto robusto)",
+      "horizonte": 3,
+      "observacoes": 10,
+      "mae": 365339.6672176147,
+      "rmse": 572921.0717778493,
+      "wape": 8.8094811995,
+      "mase": 0.6232749435,
+      "vies_pct": -6.5964600479,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "exog_calendar_pipeline",
+      "nome_modelo": "Ridge sobre regressores de calendário + pipeline CRM",
+      "horizonte": 1,
+      "observacoes": 12,
+      "mae": 593062.8579651562,
+      "rmse": 919881.9610584583,
+      "wape": 13.543197216,
+      "mase": 1.0117741172,
+      "vies_pct": -5.484845997,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "exog_calendar_pipeline",
+      "nome_modelo": "Ridge sobre regressores de calendário + pipeline CRM",
+      "horizonte": 2,
+      "observacoes": 11,
+      "mae": 751205.6514063593,
+      "rmse": 1071960.1431056855,
+      "wape": 17.042233679,
+      "mase": 1.2815680911,
+      "vies_pct": -8.9493912337,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "exog_calendar_pipeline",
+      "nome_modelo": "Ridge sobre regressores de calendário + pipeline CRM",
+      "horizonte": 3,
+      "observacoes": 10,
+      "mae": 595332.1640401626,
+      "rmse": 745973.5413543063,
+      "wape": 14.3553191104,
+      "mase": 1.0156455873,
+      "vies_pct": -7.3389204472,
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    }
+  ],
+  "diebold_mariano": [
+    {
+      "modelo": "drift",
+      "nome_modelo": "Drift",
+      "n_pares": 33,
+      "perda": "abs_error",
+      "diferenca_perda_media": -1439043.986472939,
+      "dm_estatistica": -5.0574310374,
+      "p_valor": 4.249e-07,
+      "conclusao": "selecionado significativamente melhor; amostra pequena, aproximação normal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "fourier_trend",
+      "nome_modelo": "Tendência com termos de Fourier anuais",
+      "n_pares": 33,
+      "perda": "abs_error",
+      "diferenca_perda_media": -1331223.269179412,
+      "dm_estatistica": -4.867221863,
+      "p_valor": 1.1318e-06,
+      "conclusao": "selecionado significativamente melhor; amostra pequena, aproximação normal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "linear_trend",
+      "nome_modelo": "Tendência linear",
+      "n_pares": 33,
+      "perda": "abs_error",
+      "diferenca_perda_media": -905229.2350169951,
+      "dm_estatistica": -4.7799760308,
+      "p_valor": 1.7532e-06,
+      "conclusao": "selecionado significativamente melhor; amostra pequena, aproximação normal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "moving_average_3m",
+      "nome_modelo": "Média móvel de três meses",
+      "n_pares": 33,
+      "perda": "abs_error",
+      "diferenca_perda_media": -1208862.336104232,
+      "dm_estatistica": -4.637833292,
+      "p_valor": 3.5208e-06,
+      "conclusao": "selecionado significativamente melhor; amostra pequena, aproximação normal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "naive",
+      "nome_modelo": "Último valor",
+      "n_pares": 33,
+      "perda": "abs_error",
+      "diferenca_perda_media": -1297636.8484274638,
+      "dm_estatistica": -4.5760031065,
+      "p_valor": 4.7394e-06,
+      "conclusao": "selecionado significativamente melhor; amostra pequena, aproximação normal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "fourier_trend_k2",
+      "nome_modelo": "Tendência com dois pares anuais de Fourier",
+      "n_pares": 33,
+      "perda": "abs_error",
+      "diferenca_perda_media": -466056.9026046031,
+      "dm_estatistica": -3.8225004089,
+      "p_valor": 0.0001321053,
+      "conclusao": "selecionado significativamente melhor; amostra pequena, aproximação normal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "exog_calendar_pipeline",
+      "nome_modelo": "Ridge sobre regressores de calendário + pipeline CRM",
+      "n_pares": 33,
+      "perda": "abs_error",
+      "diferenca_perda_media": -223323.1124109022,
+      "dm_estatistica": -3.1773476929,
+      "p_valor": 0.0014862873,
+      "conclusao": "selecionado significativamente melhor; amostra pequena, aproximação normal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "holt_damped_deseasonalized",
+      "nome_modelo": "Holt amortecido sobre a série dessazonalizada",
+      "n_pares": 33,
+      "perda": "abs_error",
+      "diferenca_perda_media": -161442.0669322624,
+      "dm_estatistica": -2.6724475038,
+      "p_valor": 0.0075300155,
+      "conclusao": "selecionado significativamente melhor; amostra pequena, aproximação normal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "theta",
+      "nome_modelo": "Método Theta",
+      "n_pares": 33,
+      "perda": "abs_error",
+      "diferenca_perda_media": -52422.2460417808,
+      "dm_estatistica": -1.7368421366,
+      "p_valor": 0.0824150392,
+      "conclusao": "sem diferença significativa a 5%; amostra pequena, aproximação normal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "ensemble_median",
+      "nome_modelo": "Ensemble por mediana (subconjunto robusto)",
+      "n_pares": 33,
+      "perda": "abs_error",
+      "diferenca_perda_media": -32685.6261530175,
+      "dm_estatistica": -1.1564736474,
+      "p_valor": 0.2474874726,
+      "conclusao": "sem diferença significativa a 5%; amostra pequena, aproximação normal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "seasonal_naive_growth",
+      "nome_modelo": "Ingênuo sazonal com crescimento",
+      "n_pares": 33,
+      "perda": "abs_error",
+      "diferenca_perda_media": -77775.9710483865,
+      "dm_estatistica": -0.9701066769,
+      "p_valor": 0.3319933212,
+      "conclusao": "sem diferença significativa a 5%; amostra pequena, aproximação normal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "modelo": "seasonal_naive_12m",
+      "nome_modelo": "Ingênuo sazonal (12 meses)",
+      "n_pares": 33,
+      "perda": "abs_error",
+      "diferenca_perda_media": -22777.8529729187,
+      "dm_estatistica": -0.2421505669,
+      "p_valor": 0.8086634971,
+      "conclusao": "sem diferença significativa a 5%; amostra pequena, aproximação normal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    }
+  ],
+  "calibragem": [
+    {
+      "nivel_nominal": 50,
+      "cobertura_empirica": 54.5454545455,
+      "erro_calibracao": -4.5454545455,
+      "largura_absoluta_media": 552039.7605243562,
+      "largura_relativa_media": 0.1421508683,
+      "observacoes": 33,
+      "metodo": "leave_one_out_conformal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "nivel_nominal": 60,
+      "cobertura_empirica": 63.6363636364,
+      "erro_calibracao": -3.6363636364,
+      "largura_absoluta_media": 665937.0032361652,
+      "largura_relativa_media": 0.1714300872,
+      "observacoes": 33,
+      "metodo": "leave_one_out_conformal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "nivel_nominal": 70,
+      "cobertura_empirica": 75.7575757576,
+      "erro_calibracao": -5.7575757576,
+      "largura_absoluta_media": 827594.3209317148,
+      "largura_relativa_media": 0.2134231731,
+      "observacoes": 33,
+      "metodo": "leave_one_out_conformal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "nivel_nominal": 80,
+      "cobertura_empirica": 87.8787878788,
+      "erro_calibracao": -7.8787878788,
+      "largura_absoluta_media": 1418012.7118793877,
+      "largura_relativa_media": 0.3666445384,
+      "observacoes": 33,
+      "metodo": "leave_one_out_conformal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "nivel_nominal": 90,
+      "cobertura_empirica": 90.9090909091,
+      "erro_calibracao": -0.9090909091,
+      "largura_absoluta_media": 4816525.175720699,
+      "largura_relativa_media": 1.2556216292,
+      "observacoes": 33,
+      "metodo": "leave_one_out_conformal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "nivel_nominal": 95,
+      "cobertura_empirica": 90.9090909091,
+      "erro_calibracao": 4.0909090909,
+      "largura_absoluta_media": 4816525.175720699,
+      "largura_relativa_media": 1.2556216292,
+      "observacoes": 33,
+      "metodo": "leave_one_out_conformal",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    }
+  ],
+  "cenarios": [
+    {
+      "cenario": "base",
+      "metodo": "banda_estatistica",
+      "mes": "2026-09-01",
+      "horizonte": 1,
+      "valor": 5604205.1716396,
+      "premissa": "conformal 80% band around the Decomposição clássica + tendência linear point forecast",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "base",
+      "metodo": "premissa_de_crescimento",
+      "mes": "2026-09-01",
+      "horizonte": 1,
+      "valor": 4289606.310906209,
+      "premissa": "prior-year month x (1 + g[+0.056] +/- s[0.191])",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "base",
+      "metodo": "combinado",
+      "mes": "2026-09-01",
+      "horizonte": 1,
+      "valor": 4946905.741272904,
+      "premissa": "mean of the statistical-band and growth-assumption values",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "otimista",
+      "metodo": "banda_estatistica",
+      "mes": "2026-09-01",
+      "horizonte": 1,
+      "valor": 6326911.110141758,
+      "premissa": "conformal 80% band around the Decomposição clássica + tendência linear point forecast",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "otimista",
+      "metodo": "premissa_de_crescimento",
+      "mes": "2026-09-01",
+      "horizonte": 1,
+      "valor": 5064550.702985283,
+      "premissa": "prior-year month x (1 + g[+0.056] +/- s[0.191])",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "otimista",
+      "metodo": "combinado",
+      "mes": "2026-09-01",
+      "horizonte": 1,
+      "valor": 5695730.90656352,
+      "premissa": "mean of the statistical-band and growth-assumption values",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "pessimista",
+      "metodo": "banda_estatistica",
+      "mes": "2026-09-01",
+      "horizonte": 1,
+      "valor": 4881499.233137442,
+      "premissa": "conformal 80% band around the Decomposição clássica + tendência linear point forecast",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "pessimista",
+      "metodo": "premissa_de_crescimento",
+      "mes": "2026-09-01",
+      "horizonte": 1,
+      "valor": 3514661.9188271356,
+      "premissa": "prior-year month x (1 + g[+0.056] +/- s[0.191])",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "pessimista",
+      "metodo": "combinado",
+      "mes": "2026-09-01",
+      "horizonte": 1,
+      "valor": 4198080.575982288,
+      "premissa": "mean of the statistical-band and growth-assumption values",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "base",
+      "metodo": "banda_estatistica",
+      "mes": "2026-10-01",
+      "horizonte": 2,
+      "valor": 6347885.754943396,
+      "premissa": "conformal 80% band around the Decomposição clássica + tendência linear point forecast",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "base",
+      "metodo": "premissa_de_crescimento",
+      "mes": "2026-10-01",
+      "horizonte": 2,
+      "valor": 7409645.197350055,
+      "premissa": "prior-year month x (1 + g[+0.056] +/- s[0.191])",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "base",
+      "metodo": "combinado",
+      "mes": "2026-10-01",
+      "horizonte": 2,
+      "valor": 6878765.476146726,
+      "premissa": "mean of the statistical-band and growth-assumption values",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "otimista",
+      "metodo": "banda_estatistica",
+      "mes": "2026-10-01",
+      "horizonte": 2,
+      "valor": 7125627.778627327,
+      "premissa": "conformal 80% band around the Decomposição clássica + tendência linear point forecast",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "otimista",
+      "metodo": "premissa_de_crescimento",
+      "mes": "2026-10-01",
+      "horizonte": 2,
+      "valor": 8748244.261414051,
+      "premissa": "prior-year month x (1 + g[+0.056] +/- s[0.191])",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "otimista",
+      "metodo": "combinado",
+      "mes": "2026-10-01",
+      "horizonte": 2,
+      "valor": 7936936.020020689,
+      "premissa": "mean of the statistical-band and growth-assumption values",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "pessimista",
+      "metodo": "banda_estatistica",
+      "mes": "2026-10-01",
+      "horizonte": 2,
+      "valor": 5570143.731259465,
+      "premissa": "conformal 80% band around the Decomposição clássica + tendência linear point forecast",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "pessimista",
+      "metodo": "premissa_de_crescimento",
+      "mes": "2026-10-01",
+      "horizonte": 2,
+      "valor": 6071046.133286058,
+      "premissa": "prior-year month x (1 + g[+0.056] +/- s[0.191])",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "pessimista",
+      "metodo": "combinado",
+      "mes": "2026-10-01",
+      "horizonte": 2,
+      "valor": 5820594.932272762,
+      "premissa": "mean of the statistical-band and growth-assumption values",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "base",
+      "metodo": "banda_estatistica",
+      "mes": "2026-11-01",
+      "horizonte": 3,
+      "valor": 5687136.094478699,
+      "premissa": "conformal 80% band around the Decomposição clássica + tendência linear point forecast",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "base",
+      "metodo": "premissa_de_crescimento",
+      "mes": "2026-11-01",
+      "horizonte": 3,
+      "valor": 5405929.685626226,
+      "premissa": "prior-year month x (1 + g[+0.056] +/- s[0.191])",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "base",
+      "metodo": "combinado",
+      "mes": "2026-11-01",
+      "horizonte": 3,
+      "valor": 5546532.890052462,
+      "premissa": "mean of the statistical-band and growth-assumption values",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "otimista",
+      "metodo": "banda_estatistica",
+      "mes": "2026-11-01",
+      "horizonte": 3,
+      "valor": 6381405.681620213,
+      "premissa": "conformal 80% band around the Decomposição clássica + tendência linear point forecast",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "otimista",
+      "metodo": "premissa_de_crescimento",
+      "mes": "2026-11-01",
+      "horizonte": 3,
+      "valor": 6382544.924931209,
+      "premissa": "prior-year month x (1 + g[+0.056] +/- s[0.191])",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "otimista",
+      "metodo": "combinado",
+      "mes": "2026-11-01",
+      "horizonte": 3,
+      "valor": 6381975.303275711,
+      "premissa": "mean of the statistical-band and growth-assumption values",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "pessimista",
+      "metodo": "banda_estatistica",
+      "mes": "2026-11-01",
+      "horizonte": 3,
+      "valor": 4992866.507337186,
+      "premissa": "conformal 80% band around the Decomposição clássica + tendência linear point forecast",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "pessimista",
+      "metodo": "premissa_de_crescimento",
+      "mes": "2026-11-01",
+      "horizonte": 3,
+      "valor": 4429314.4463212425,
+      "premissa": "prior-year month x (1 + g[+0.056] +/- s[0.191])",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    },
+    {
+      "cenario": "pessimista",
+      "metodo": "combinado",
+      "mes": "2026-11-01",
+      "horizonte": 3,
+      "valor": 4711090.476829214,
+      "premissa": "mean of the statistical-band and growth-assumption values",
+      "_referencia": "2026-08-31",
+      "_gerado_em": "2026-09-07T11:44:32.847720+00:00"
+    }
+  ],
+  "reconciliacao": [
+    {
+      "componente": "previsao_total_3m",
+      "valor": 17639227.021061696,
+      "detalhe": "sum of the three monthly points"
+    },
+    {
+      "componente": "realizado_3m_anterior",
+      "valor": 13508221.739999998,
+      "detalhe": "last three observed months"
+    },
+    {
+      "componente": "mesmos_3_meses_ano_anterior",
+      "valor": 12253493.84,
+      "detalhe": "Sep-Nov one year earlier"
+    },
+    {
+      "componente": "variacao_anual_implicita_pct",
+      "valor": 43.9526330317,
+      "detalhe": "forecast vs same three months prior year"
+    },
+    {
+      "componente": "run_rate_anualizado",
+      "valor": 70556908.08424678,
+      "detalhe": "three-month average x 12"
+    }
+  ],
+  "bootstrap": [
+    {
+      "quantil": "P05",
+      "total_3m": 17141392.879265532,
+      "vs_base_pct": -2.8223126853
+    },
+    {
+      "quantil": "P10",
+      "total_3m": 17362752.414850492,
+      "vs_base_pct": -1.567385044
+    },
+    {
+      "quantil": "P25",
+      "total_3m": 17694782.354440294,
+      "vs_base_pct": 0.3149533328
+    },
+    {
+      "quantil": "P50",
+      "total_3m": 18120553.651161503,
+      "vs_base_pct": 2.7287285862
+    },
+    {
+      "quantil": "P75",
+      "total_3m": 18864919.057811525,
+      "vs_base_pct": 6.9486720438
+    },
+    {
+      "quantil": "P90",
+      "total_3m": 20920040.84906965,
+      "vs_base_pct": 18.5995328712
+    },
+    {
+      "quantil": "P95",
+      "total_3m": 21300780.040481035,
+      "vs_base_pct": 20.7580128939
+    }
+  ],
+  "backtest_selecionado": [
+    {
+      "mes_previsto": "2025-09-01",
+      "horizonte": 1,
+      "realizado": 4061587.27,
+      "previsto": 3758283.7884848486
+    },
+    {
+      "mes_previsto": "2025-10-01",
+      "horizonte": 1,
+      "realizado": 7015776.84,
+      "previsto": 4168188.1742045693
+    },
+    {
+      "mes_previsto": "2025-10-01",
+      "horizonte": 2,
+      "realizado": 7015776.84,
+      "previsto": 3698593.1649184152
+    },
+    {
+      "mes_previsto": "2025-11-01",
+      "horizonte": 1,
+      "realizado": 5118571.17,
+      "previsto": 5396941.403111344
+    },
+    {
+      "mes_previsto": "2025-11-01",
+      "horizonte": 2,
+      "realizado": 5118571.17,
+      "previsto": 4643269.745743306
+    },
+    {
+      "mes_previsto": "2025-11-01",
+      "horizonte": 3,
+      "realizado": 5118571.17,
+      "previsto": 3638902.5413519815
+    },
+    {
+      "mes_previsto": "2025-12-01",
+      "horizonte": 1,
+      "realizado": 2966608.5,
+      "previsto": 2919714.9457138213
+    },
+    {
+      "mes_previsto": "2025-12-01",
+      "horizonte": 2,
+      "realizado": 2966608.5,
+      "previsto": 2776885.3539909055
+    },
+    {
+      "mes_previsto": "2025-12-01",
+      "horizonte": 3,
+      "realizado": 2966608.5,
+      "previsto": 2359605.473025875
+    },
+    {
+      "mes_previsto": "2026-01-01",
+      "horizonte": 1,
+      "realizado": 2464039.29,
+      "previsto": 2530464.3554942138
+    },
+    {
+      "mes_previsto": "2026-01-01",
+      "horizonte": 2,
+      "realizado": 2464039.29,
+      "previsto": 2535347.857688718
+    },
+    {
+      "mes_previsto": "2026-01-01",
+      "horizonte": 3,
+      "realizado": 2464039.29,
+      "previsto": 2432945.5750503214
+    },
+    {
+      "mes_previsto": "2026-02-01",
+      "horizonte": 1,
+      "realizado": 2847212.27,
+      "previsto": 2601140.0512960497
+    },
+    {
+      "mes_previsto": "2026-02-01",
+      "horizonte": 2,
+      "realizado": 2847212.27,
+      "previsto": 2615170.4355558525
+    },
+    {
+      "mes_previsto": "2026-02-01",
+      "horizonte": 3,
+      "realizado": 2847212.27,
+      "previsto": 2612492.719565057
+    },
+    {
+      "mes_previsto": "2026-03-01",
+      "horizonte": 1,
+      "realizado": 4118430.21,
+      "previsto": 4155323.077749022
+    },
+    {
+      "mes_previsto": "2026-03-01",
+      "horizonte": 2,
+      "realizado": 4118430.21,
+      "previsto": 4099249.4722460727
+    },
+    {
+      "mes_previsto": "2026-03-01",
+      "horizonte": 3,
+      "realizado": 4118430.21,
+      "previsto": 4105910.3080745884
+    },
+    {
+      "mes_previsto": "2026-04-01",
+      "horizonte": 1,
+      "realizado": 6170660.16,
+      "previsto": 6700194.9414755
+    },
+    {
+      "mes_previsto": "2026-04-01",
+      "horizonte": 2,
+      "realizado": 6170660.16,
+      "previsto": 6694458.018544168
+    },
+    {
+      "mes_previsto": "2026-04-01",
+      "horizonte": 3,
+      "realizado": 6170660.16,
+      "previsto": 6596446.418605879
+    },
+    {
+      "mes_previsto": "2026-05-01",
+      "horizonte": 1,
+      "realizado": 4277446.5,
+      "previsto": 4281361.54606354
+    },
+    {
+      "mes_previsto": "2026-05-01",
+      "horizonte": 2,
+      "realizado": 4277446.5,
+      "previsto": 4314205.604370695
+    },
+    {
+      "mes_previsto": "2026-05-01",
+      "horizonte": 3,
+      "realizado": 4277446.5,
+      "previsto": 4310543.342899135
+    },
+    {
+      "mes_previsto": "2026-06-01",
+      "horizonte": 1,
+      "realizado": 5837029.95,
+      "previsto": 5549372.311849832
+    },
+    {
+      "mes_previsto": "2026-06-01",
+      "horizonte": 2,
+      "realizado": 5837029.95,
+      "previsto": 5548635.648896819
+    },
+    {
+      "mes_previsto": "2026-06-01",
+      "horizonte": 3,
+      "realizado": 5837029.95,
+      "previsto": 5595100.2422774
+    },
+    {
+      "mes_previsto": "2026-07-01",
+      "horizonte": 1,
+      "realizado": 3911944.09,
+      "previsto": 3582423.9158836496
+    },
+    {
+      "mes_previsto": "2026-07-01",
+      "horizonte": 2,
+      "realizado": 3911944.09,
+      "previsto": 3565607.338074687
+    },
+    {
+      "mes_previsto": "2026-07-01",
+      "horizonte": 3,
+      "realizado": 3911944.09,
+      "previsto": 3565172.867511377
+    },
+    {
+      "mes_previsto": "2026-08-01",
+      "horizonte": 1,
+      "realizado": 3759247.7,
+      "previsto": 3761884.5993384575
+    },
+    {
+      "mes_previsto": "2026-08-01",
+      "horizonte": 2,
+      "realizado": 3759247.7,
+      "previsto": 3732530.4551183237
+    },
+    {
+      "mes_previsto": "2026-08-01",
+      "horizonte": 3,
+      "realizado": 3759247.7,
+      "previsto": 3713716.434613237
+    }
+  ],
+  "tabelas": {
+    "forecast": [
+      {
+        "Mês": "2026-09-01",
+        "H": 1,
+        "Ano anterior": "R$ 4,061,587.27",
+        "Previsão": "R$ 5,604,205.17",
+        "Var. anual %": "38.0%",
+        "Var. mensal %": "49.1%",
+        "Lim. inf. 80%": "R$ 4,881,499.23",
+        "Lim. sup. 80%": "R$ 6,326,911.11",
+        "Lim. inf. 95%": "R$ 2,756,616.51",
+        "Lim. sup. 95%": "R$ 8,451,793.84",
+        "Largura % do ponto": "101.6%"
+      },
+      {
+        "Mês": "2026-10-01",
+        "H": 2,
+        "Ano anterior": "R$ 7,015,776.84",
+        "Previsão": "R$ 6,347,885.75",
+        "Var. anual %": "-9.5%",
+        "Var. mensal %": "13.3%",
+        "Lim. inf. 80%": "R$ 5,570,143.73",
+        "Lim. sup. 80%": "R$ 7,125,627.78",
+        "Lim. inf. 95%": "R$ 3,030,702.08",
+        "Lim. sup. 95%": "R$ 9,665,069.43",
+        "Largura % do ponto": "104.5%"
+      },
+      {
+        "Mês": "2026-11-01",
+        "H": 3,
+        "Ano anterior": "R$ 5,118,571.17",
+        "Previsão": "R$ 5,687,136.09",
+        "Var. anual %": "11.1%",
+        "Var. mensal %": "-10.4%",
+        "Lim. inf. 80%": "R$ 4,992,866.51",
+        "Lim. sup. 80%": "R$ 6,381,405.68",
+        "Lim. inf. 95%": "R$ 4,207,467.47",
+        "Lim. sup. 95%": "R$ 7,166,804.72",
+        "Largura % do ponto": "52.0%"
+      }
+    ],
+    "leaderboard": [
+      {
+        "Modelo": "Decomposição clássica + tendência linear",
+        "Família": "Decomposição",
+        "k": 3,
+        "Obs": 33,
+        "MAE": "R$ 423,141.68",
+        "RMSE": "R$ 845,672.03",
+        "MAPE %": "8.1%",
+        "sMAPE %": "9.2%",
+        "WAPE %": "9.8%",
+        "MASE": "0.722",
+        "Viés %": "-7.0%",
+        "Cob. 80%": "75.8%",
+        "Cob. 95%": "90.9%",
+        "Largura rel.": "0.212",
+        "Guardrails": "sim",
+        "Selecionado": "sim"
+      },
+      {
+        "Modelo": "Ingênuo sazonal (12 meses)",
+        "Família": "Ingênuo",
+        "k": 1,
+        "Obs": 33,
+        "MAE": "R$ 445,919.53",
+        "RMSE": "R$ 749,692.16",
+        "MAPE %": "9.8%",
+        "sMAPE %": "10.3%",
+        "WAPE %": "10.3%",
+        "MASE": "0.761",
+        "Viés %": "-7.0%",
+        "Cob. 80%": "72.7%",
+        "Cob. 95%": "84.8%",
+        "Largura rel.": "0.246",
+        "Guardrails": "sim",
+        "Selecionado": "não"
+      },
+      {
+        "Modelo": "Ensemble por mediana (subconjunto robusto)",
+        "Família": "Ensemble",
+        "k": 0,
+        "Obs": 33,
+        "MAE": "R$ 455,827.30",
+        "RMSE": "R$ 906,331.83",
+        "MAPE %": "8.8%",
+        "sMAPE %": "10.0%",
+        "WAPE %": "10.6%",
+        "MASE": "0.778",
+        "Viés %": "-7.7%",
+        "Cob. 80%": "75.8%",
+        "Cob. 95%": "90.9%",
+        "Largura rel.": "0.240",
+        "Guardrails": "sim",
+        "Selecionado": "não"
+      },
+      {
+        "Modelo": "Método Theta",
+        "Família": "Theta",
+        "k": 3,
+        "Obs": 33,
+        "MAE": "R$ 475,563.92",
+        "RMSE": "R$ 928,318.74",
+        "MAPE %": "9.2%",
+        "sMAPE %": "10.5%",
+        "WAPE %": "11.0%",
+        "MASE": "0.811",
+        "Viés %": "-7.9%",
+        "Cob. 80%": "75.8%",
+        "Cob. 95%": "90.9%",
+        "Largura rel.": "0.266",
+        "Guardrails": "sim",
+        "Selecionado": "não"
+      },
+      {
+        "Modelo": "Ingênuo sazonal com crescimento",
+        "Família": "Ingênuo",
+        "k": 2,
+        "Obs": 33,
+        "MAE": "R$ 500,917.65",
+        "RMSE": "R$ 971,744.99",
+        "MAPE %": "10.2%",
+        "sMAPE %": "11.2%",
+        "WAPE %": "11.6%",
+        "MASE": "0.855",
+        "Viés %": "-4.2%",
+        "Cob. 80%": "75.8%",
+        "Cob. 95%": "87.9%",
+        "Largura rel.": "0.285",
+        "Guardrails": "sim",
+        "Selecionado": "não"
+      },
+      {
+        "Modelo": "Holt amortecido sobre a série dessazonalizada",
+        "Família": "Suavização exponencial",
+        "k": 4,
+        "Obs": 33,
+        "MAE": "R$ 584,583.75",
+        "RMSE": "R$ 1,011,243.79",
+        "MAPE %": "11.8%",
+        "sMAPE %": "13.1%",
+        "WAPE %": "13.5%",
+        "MASE": "0.997",
+        "Viés %": "-6.1%",
+        "Cob. 80%": "75.8%",
+        "Cob. 95%": "90.9%",
+        "Largura rel.": "0.352",
+        "Guardrails": "sim",
+        "Selecionado": "não"
+      },
+      {
+        "Modelo": "Ridge sobre regressores de calendário + pipeline CRM",
+        "Família": "Regressão (exógena)",
+        "k": 9,
+        "Obs": 33,
+        "MAE": "R$ 646,464.79",
+        "RMSE": "R$ 927,019.39",
+        "MAPE %": "13.7%",
+        "sMAPE %": "14.8%",
+        "WAPE %": "15.0%",
+        "MASE": "1.103",
+        "Viés %": "-7.2%",
+        "Cob. 80%": "75.8%",
+        "Cob. 95%": "90.9%",
+        "Largura rel.": "0.447",
+        "Guardrails": "não",
+        "Selecionado": "não"
+      },
+      {
+        "Modelo": "Tendência com dois pares anuais de Fourier",
+        "Família": "Regressão",
+        "k": 6,
+        "Obs": 33,
+        "MAE": "R$ 889,198.58",
+        "RMSE": "R$ 1,293,770.16",
+        "MAPE %": "18.8%",
+        "sMAPE %": "21.6%",
+        "WAPE %": "20.6%",
+        "MASE": "1.517",
+        "Viés %": "-11.3%",
+        "Cob. 80%": "78.8%",
+        "Cob. 95%": "90.9%",
+        "Largura rel.": "0.712",
+        "Guardrails": "não",
+        "Selecionado": "não"
+      },
+      {
+        "Modelo": "Tendência linear",
+        "Família": "Regressão",
+        "k": 2,
+        "Obs": 33,
+        "MAE": "R$ 1,328,370.91",
+        "RMSE": "R$ 1,614,866.14",
+        "MAPE %": "33.1%",
+        "sMAPE %": "30.9%",
+        "WAPE %": "30.8%",
+        "MASE": "2.266",
+        "Viés %": "-4.0%",
+        "Cob. 80%": "72.7%",
+        "Cob. 95%": "87.9%",
+        "Largura rel.": "1.084",
+        "Guardrails": "não",
+        "Selecionado": "não"
+      },
+      {
+        "Modelo": "Média móvel de três meses",
+        "Família": "Suavização",
+        "k": 1,
+        "Obs": 33,
+        "MAE": "R$ 1,632,004.01",
+        "RMSE": "R$ 1,898,157.47",
+        "MAPE %": "41.4%",
+        "sMAPE %": "38.0%",
+        "WAPE %": "37.8%",
+        "MASE": "2.784",
+        "Viés %": "-1.3%",
+        "Cob. 80%": "72.7%",
+        "Cob. 95%": "84.8%",
+        "Largura rel.": "1.336",
+        "Guardrails": "não",
+        "Selecionado": "não"
+      },
+      {
+        "Modelo": "Último valor",
+        "Família": "Ingênuo",
+        "k": 1,
+        "Obs": 33,
+        "MAE": "R$ 1,720,778.53",
+        "RMSE": "R$ 2,082,547.34",
+        "MAPE %": "43.3%",
+        "sMAPE %": "38.5%",
+        "WAPE %": "39.8%",
+        "MASE": "2.936",
+        "Viés %": "0.6%",
+        "Cob. 80%": "75.8%",
+        "Cob. 95%": "87.9%",
+        "Largura rel.": "1.330",
+        "Guardrails": "não",
+        "Selecionado": "não"
+      },
+      {
+        "Modelo": "Tendência com termos de Fourier anuais",
+        "Família": "Regressão",
+        "k": 4,
+        "Obs": 33,
+        "MAE": "R$ 1,754,364.95",
+        "RMSE": "R$ 2,365,609.44",
+        "MAPE %": "38.8%",
+        "sMAPE %": "48.7%",
+        "WAPE %": "40.6%",
+        "MASE": "2.993",
+        "Viés %": "-17.6%",
+        "Cob. 80%": "72.7%",
+        "Cob. 95%": "90.9%",
+        "Largura rel.": "1.223",
+        "Guardrails": "não",
+        "Selecionado": "não"
+      },
+      {
+        "Modelo": "Drift",
+        "Família": "Regressão",
+        "k": 2,
+        "Obs": 33,
+        "MAE": "R$ 1,862,185.67",
+        "RMSE": "R$ 2,256,045.31",
+        "MAPE %": "45.8%",
+        "sMAPE %": "43.2%",
+        "WAPE %": "43.1%",
+        "MASE": "3.177",
+        "Viés %": "-4.5%",
+        "Cob. 80%": "75.8%",
+        "Cob. 95%": "87.9%",
+        "Largura rel.": "1.388",
+        "Guardrails": "não",
+        "Selecionado": "não"
+      }
+    ],
+    "diebold_mariano": [
+      {
+        "Modelo rival": "Drift",
+        "Pares": 33,
+        "Dif. média de perda (R$)": "R$ -1,439,043.99",
+        "Estatística DM": "-5.057",
+        "p-valor": "0.000",
+        "Conclusão": "selecionado significativamente melhor; amostra pequena, aproximação normal"
+      },
+      {
+        "Modelo rival": "Tendência com termos de Fourier anuais",
+        "Pares": 33,
+        "Dif. média de perda (R$)": "R$ -1,331,223.27",
+        "Estatística DM": "-4.867",
+        "p-valor": "0.000",
+        "Conclusão": "selecionado significativamente melhor; amostra pequena, aproximação normal"
+      },
+      {
+        "Modelo rival": "Tendência linear",
+        "Pares": 33,
+        "Dif. média de perda (R$)": "R$ -905,229.24",
+        "Estatística DM": "-4.780",
+        "p-valor": "0.000",
+        "Conclusão": "selecionado significativamente melhor; amostra pequena, aproximação normal"
+      },
+      {
+        "Modelo rival": "Média móvel de três meses",
+        "Pares": 33,
+        "Dif. média de perda (R$)": "R$ -1,208,862.34",
+        "Estatística DM": "-4.638",
+        "p-valor": "0.000",
+        "Conclusão": "selecionado significativamente melhor; amostra pequena, aproximação normal"
+      },
+      {
+        "Modelo rival": "Último valor",
+        "Pares": 33,
+        "Dif. média de perda (R$)": "R$ -1,297,636.85",
+        "Estatística DM": "-4.576",
+        "p-valor": "0.000",
+        "Conclusão": "selecionado significativamente melhor; amostra pequena, aproximação normal"
+      },
+      {
+        "Modelo rival": "Tendência com dois pares anuais de Fourier",
+        "Pares": 33,
+        "Dif. média de perda (R$)": "R$ -466,056.90",
+        "Estatística DM": "-3.823",
+        "p-valor": "0.000",
+        "Conclusão": "selecionado significativamente melhor; amostra pequena, aproximação normal"
+      },
+      {
+        "Modelo rival": "Ridge sobre regressores de calendário + pipeline CRM",
+        "Pares": 33,
+        "Dif. média de perda (R$)": "R$ -223,323.11",
+        "Estatística DM": "-3.177",
+        "p-valor": "0.001",
+        "Conclusão": "selecionado significativamente melhor; amostra pequena, aproximação normal"
+      },
+      {
+        "Modelo rival": "Holt amortecido sobre a série dessazonalizada",
+        "Pares": 33,
+        "Dif. média de perda (R$)": "R$ -161,442.07",
+        "Estatística DM": "-2.672",
+        "p-valor": "0.008",
+        "Conclusão": "selecionado significativamente melhor; amostra pequena, aproximação normal"
+      },
+      {
+        "Modelo rival": "Método Theta",
+        "Pares": 33,
+        "Dif. média de perda (R$)": "R$ -52,422.25",
+        "Estatística DM": "-1.737",
+        "p-valor": "0.082",
+        "Conclusão": "sem diferença significativa a 5%; amostra pequena, aproximação normal"
+      },
+      {
+        "Modelo rival": "Ensemble por mediana (subconjunto robusto)",
+        "Pares": 33,
+        "Dif. média de perda (R$)": "R$ -32,685.63",
+        "Estatística DM": "-1.156",
+        "p-valor": "0.247",
+        "Conclusão": "sem diferença significativa a 5%; amostra pequena, aproximação normal"
+      },
+      {
+        "Modelo rival": "Ingênuo sazonal com crescimento",
+        "Pares": 33,
+        "Dif. média de perda (R$)": "R$ -77,775.97",
+        "Estatística DM": "-0.970",
+        "p-valor": "0.332",
+        "Conclusão": "sem diferença significativa a 5%; amostra pequena, aproximação normal"
+      },
+      {
+        "Modelo rival": "Ingênuo sazonal (12 meses)",
+        "Pares": 33,
+        "Dif. média de perda (R$)": "R$ -22,777.85",
+        "Estatística DM": "-0.242",
+        "p-valor": "0.809",
+        "Conclusão": "sem diferença significativa a 5%; amostra pequena, aproximação normal"
+      }
+    ],
+    "calibragem": [
+      {
+        "Nível nominal %": 50,
+        "Empírico %": "54.5%",
+        "Lacuna de calibração (pp)": "-4.5",
+        "Largura média": "R$ 552,039.76",
+        "Largura rel.": "0.142",
+        "Obs": 33
+      },
+      {
+        "Nível nominal %": 60,
+        "Empírico %": "63.6%",
+        "Lacuna de calibração (pp)": "-3.6",
+        "Largura média": "R$ 665,937.00",
+        "Largura rel.": "0.171",
+        "Obs": 33
+      },
+      {
+        "Nível nominal %": 70,
+        "Empírico %": "75.8%",
+        "Lacuna de calibração (pp)": "-5.8",
+        "Largura média": "R$ 827,594.32",
+        "Largura rel.": "0.213",
+        "Obs": 33
+      },
+      {
+        "Nível nominal %": 80,
+        "Empírico %": "87.9%",
+        "Lacuna de calibração (pp)": "-7.9",
+        "Largura média": "R$ 1,418,012.71",
+        "Largura rel.": "0.367",
+        "Obs": 33
+      },
+      {
+        "Nível nominal %": 90,
+        "Empírico %": "90.9%",
+        "Lacuna de calibração (pp)": "-0.9",
+        "Largura média": "R$ 4,816,525.18",
+        "Largura rel.": "1.256",
+        "Obs": 33
+      },
+      {
+        "Nível nominal %": 95,
+        "Empírico %": "90.9%",
+        "Lacuna de calibração (pp)": "4.1",
+        "Largura média": "R$ 4,816,525.18",
+        "Largura rel.": "1.256",
+        "Obs": 33
+      }
+    ],
+    "cenarios": [
+      {
+        "Cenário": "Base",
+        "Método": "Banda estatística",
+        "Sep": "R$ 5,604,205.17",
+        "Oct": "R$ 6,347,885.75",
+        "Nov": "R$ 5,687,136.09",
+        "Total 3 meses": "R$ 17,639,227.02",
+        "Premissa": "conformal 80% band around the Decomposição clássica + tendência linear point forecast"
+      },
+      {
+        "Cenário": "Base",
+        "Método": "Premissa de crescimento",
+        "Sep": "R$ 4,289,606.31",
+        "Oct": "R$ 7,409,645.20",
+        "Nov": "R$ 5,405,929.69",
+        "Total 3 meses": "R$ 17,105,181.19",
+        "Premissa": "prior-year month x (1 + g[+0.056] +/- s[0.191])"
+      },
+      {
+        "Cenário": "Base",
+        "Método": "Combinado",
+        "Sep": "R$ 4,946,905.74",
+        "Oct": "R$ 6,878,765.48",
+        "Nov": "R$ 5,546,532.89",
+        "Total 3 meses": "R$ 17,372,204.11",
+        "Premissa": "mean of the statistical-band and growth-assumption values"
+      },
+      {
+        "Cenário": "Otimista",
+        "Método": "Banda estatística",
+        "Sep": "R$ 6,326,911.11",
+        "Oct": "R$ 7,125,627.78",
+        "Nov": "R$ 6,381,405.68",
+        "Total 3 meses": "R$ 19,833,944.57",
+        "Premissa": "conformal 80% band around the Decomposição clássica + tendência linear point forecast"
+      },
+      {
+        "Cenário": "Otimista",
+        "Método": "Premissa de crescimento",
+        "Sep": "R$ 5,064,550.70",
+        "Oct": "R$ 8,748,244.26",
+        "Nov": "R$ 6,382,544.92",
+        "Total 3 meses": "R$ 20,195,339.89",
+        "Premissa": "prior-year month x (1 + g[+0.056] +/- s[0.191])"
+      },
+      {
+        "Cenário": "Otimista",
+        "Método": "Combinado",
+        "Sep": "R$ 5,695,730.91",
+        "Oct": "R$ 7,936,936.02",
+        "Nov": "R$ 6,381,975.30",
+        "Total 3 meses": "R$ 20,014,642.23",
+        "Premissa": "mean of the statistical-band and growth-assumption values"
+      },
+      {
+        "Cenário": "Pessimista",
+        "Método": "Banda estatística",
+        "Sep": "R$ 4,881,499.23",
+        "Oct": "R$ 5,570,143.73",
+        "Nov": "R$ 4,992,866.51",
+        "Total 3 meses": "R$ 15,444,509.47",
+        "Premissa": "conformal 80% band around the Decomposição clássica + tendência linear point forecast"
+      },
+      {
+        "Cenário": "Pessimista",
+        "Método": "Premissa de crescimento",
+        "Sep": "R$ 3,514,661.92",
+        "Oct": "R$ 6,071,046.13",
+        "Nov": "R$ 4,429,314.45",
+        "Total 3 meses": "R$ 14,015,022.50",
+        "Premissa": "prior-year month x (1 + g[+0.056] +/- s[0.191])"
+      },
+      {
+        "Cenário": "Pessimista",
+        "Método": "Combinado",
+        "Sep": "R$ 4,198,080.58",
+        "Oct": "R$ 5,820,594.93",
+        "Nov": "R$ 4,711,090.48",
+        "Total 3 meses": "R$ 14,729,765.99",
+        "Premissa": "mean of the statistical-band and growth-assumption values"
+      }
+    ],
+    "reconciliacao": [
+      {
+        "Componente": "previsao_total_3m",
+        "Valor": "R$ 17,639,227.02",
+        "Detalhe": "sum of the three monthly points"
+      },
+      {
+        "Componente": "realizado_3m_anterior",
+        "Valor": "R$ 13,508,221.74",
+        "Detalhe": "last three observed months"
+      },
+      {
+        "Componente": "mesmos_3_meses_ano_anterior",
+        "Valor": "R$ 12,253,493.84",
+        "Detalhe": "Sep-Nov one year earlier"
+      },
+      {
+        "Componente": "variacao_anual_implicita_pct",
+        "Valor": "44.0%",
+        "Detalhe": "forecast vs same three months prior year"
+      },
+      {
+        "Componente": "run_rate_anualizado",
+        "Valor": "R$ 70,556,908.08",
+        "Detalhe": "three-month average x 12"
+      }
+    ]
+  }
+}

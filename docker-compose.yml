@@ -1,0 +1,21 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: rota-perfume-local:latest
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./var:/app/var        # persiste o lakehouse DuckDB e o registro do MLflow
+      - ./data:/app/data:ro   # CSVs de origem versionados (também embutidos na imagem)
+      - ./docs:/app/docs      # execution-report.md e forecast-analysis.* saem para o host
+    environment:
+      - LOCAL_USER_EMAIL=${LOCAL_USER_EMAIL:-analista@rotadoperfume.local}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 90s

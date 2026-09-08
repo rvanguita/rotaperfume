@@ -1,0 +1,46 @@
+{
+  "comercial": {
+    "title": "Rota do Perfume · Comercial",
+    "description": "Perguntas operacionais sobre vendas, margem, risco e a fila de ligações.",
+    "sources": [
+      "gold.fato_vendas", "gold.dim_cliente", "gold.dim_produto", "gold.fila_semanal",
+      "gold.receita_mensal", "gold.ranking_marcas", "gold.margem_por_categoria",
+      "gold.clientes_em_risco", "gold.efeito_lancamento", "gold.ruptura_por_marca",
+      "gold.funil_crm", "gold.risco_estoque", "gold.carteiras_orfas",
+      "gold.mart_financeiro_recebimento", "gold.forecast_faturamento_3m",
+      "gold.forecast_faturamento_modelos"
+    ],
+    "questions": {
+      "Qual é a receita total?": "SELECT round(sum(receita), 2) AS receita FROM gold.fato_vendas",
+      "Qual marca lidera a receita?": "SELECT marca, round(receita, 2) AS receita FROM gold.ranking_marcas ORDER BY receita DESC LIMIT 1",
+      "Qual categoria tem a menor margem?": "SELECT categoria, round(100*margem_percentual, 1) AS margem_pct FROM gold.margem_por_categoria ORDER BY margem_percentual LIMIT 1",
+      "Para quem devo ligar esta semana?": "SELECT vendedor, ordem, cliente_id, razao_social, score, motivo, sugestao FROM gold.fila_semanal ORDER BY score DESC LIMIT 20",
+      "Quais clientes estão em risco?": "SELECT * FROM gold.clientes_em_risco ORDER BY receita_media_mensal DESC LIMIT 20",
+      "Quais produtos precisam de atenção de estoque?": "SELECT sku, descricao, marca, saldo, status_estoque, receita_90d FROM gold.risco_estoque WHERE status_estoque<>'Disponível' ORDER BY receita_90d DESC LIMIT 20",
+      "Quais carteiras órfãs devem ser reatribuídas primeiro?": "SELECT cliente_id, razao_social, antigo_vendedor, receita_12m FROM gold.carteiras_orfas ORDER BY receita_12m DESC LIMIT 20",
+      "Qual é a previsão de faturamento para três meses?": "SELECT mes, round(previsao,2) AS previsao, round(limite_inferior_80,2) AS limite_inferior_80, round(limite_superior_80,2) AS limite_superior_80 FROM gold.forecast_faturamento_3m ORDER BY mes"
+    }
+  },
+  "direcao": {
+    "title": "Rota do Perfume · Diretoria",
+    "description": "Perguntas executivas sobre a fila, o modelo e os resultados de negócio.",
+    "sources": [
+      "gold.fila_semanal", "gold.score_propensao", "gold.modelo_metricas",
+      "gold.retorno_ligacao", "gold.fila_semanal_status", "gold.clientes_em_risco", "gold.ranking_marcas",
+      "gold.receita_mensal", "gold.funil_crm", "gold.risco_estoque",
+      "gold.carteiras_orfas", "gold.mart_financeiro_recebimento",
+      "gold.forecast_faturamento_3m", "gold.forecast_faturamento_modelos"
+    ],
+    "questions": {
+      "Para quem devo ligar esta semana?": "SELECT vendedor, ordem, cliente_id, razao_social, score, motivo, sugestao FROM gold.fila_semanal ORDER BY score DESC LIMIT 20",
+      "Quanto vale a fila desta semana?": "SELECT round(sum(score*ticket_medio), 2) AS receita_esperada FROM gold.fila_semanal",
+      "Qual é o desempenho do modelo?": "SELECT versao, round(auc, 3) AS auc, round(lift_top200, 2) AS lift_top200, acertos_top200, round(brier_score, 3) AS brier_score, round(100*calibration_gap, 1) AS calibration_gap_pct FROM gold.modelo_metricas ORDER BY _treinado_em DESC LIMIT 1",
+      "Quantas ligações da fila atual foram registradas e quantas viraram pedidos?": "SELECT count(*) FILTER (WHERE status IS NOT NULL) AS registradas, count(*) FILTER (WHERE status='vendeu') AS venderam FROM gold.fila_semanal_status",
+      "Como a receita evoluiu ao longo do tempo?": "SELECT ano, mes, receita, margem, pedidos FROM gold.receita_mensal ORDER BY ano, mes",
+      "Quanto de valor vencido precisa de cobrança?": "SELECT round(sum(coalesce(vencido,0)),2) AS vencido, sum(titulos_vencidos) AS titulos FROM gold.mart_financeiro_recebimento",
+      "Qual é o tamanho do pipeline de CRM aberto?": "SELECT etapa, sum(oportunidades) AS oportunidades, round(sum(valor_estimado),2) AS valor_estimado FROM gold.funil_crm WHERE etapa NOT IN ('Fechado ganho','Fechado perdido') GROUP BY etapa ORDER BY valor_estimado DESC",
+      "Qual é a previsão de faturamento para três meses?": "SELECT mes, round(previsao,2) AS previsao, round(limite_inferior_80,2) AS limite_inferior_80, round(limite_superior_80,2) AS limite_superior_80, round(limite_inferior_95,2) AS limite_inferior_95, round(limite_superior_95,2) AS limite_superior_95 FROM gold.forecast_faturamento_3m ORDER BY mes",
+      "Qual modelo de previsão de faturamento teve o melhor desempenho?": "SELECT nome_modelo, observacoes_backtest, round(mae,2) AS mae, round(rmse,2) AS rmse, round(mape,2) AS mape, round(wape,2) AS wape, round(vies_percentual,2) AS vies_percentual FROM gold.forecast_faturamento_modelos ORDER BY wape"
+    }
+  }
+}

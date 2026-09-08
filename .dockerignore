@@ -1,0 +1,13 @@
+.venv/
+var/
+.git/
+.github/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+.claude/
+.idea/
+.vscode/
+tests/
+docs/forecast-analysis.html

@@ -1,0 +1,16 @@
+.venv/
+var/
+mlruns/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.pyc
+*.egg-info/
+node_modules/
+.claude/
+.idea/
+.vscode/
+.DS_Store
+.streamlit/secrets.toml
+docs/forecast-analysis.html
