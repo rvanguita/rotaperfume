@@ -54,7 +54,7 @@ make app         # sobe o dashboard Streamlit localmente
                                                                                                │
                         gold.* (DuckDB)  ──leitura─────────────────────────────────────────────┘
 
-  aba "Acompanhamento" ──write-back──► gold.retorno_ligacao ──► volta como treino no próximo ml_features  (loop)
+  aba "Acompanhamento" ──write-back──► gold.retorno_ligacao ──► gold.fila_semanal_status  (ainda não entra no treino)
   aba "Perguntar" ──pergunta livre──► Ollama :11434 (opcional)
 
   make check = pipeline → validação → pytest → ruff   ·   CI (GitHub Actions) em cada PR p/ main
@@ -64,10 +64,11 @@ Os CSVs de origem entram como **bronze** (cópia crua), ganham contratos no **si
 servidos no **gold** (dimensões, `fato_vendas`, marts e views). Sobre o gold rodam o modelo
 de propensão + a fila semanal, a previsão de faturamento, o assistente curado e o dashboard
 Streamlit — tudo em DuckDB local, sem nuvem. O `rota pipeline` executa as 17 tarefas nessa
-ordem e termina na auditoria de metadados, que falha se qualquer objeto ou coluna `gold`
-ficar sem `COMMENT`. O bloco acima resume os componentes e as portas (`:8501` Streamlit,
-`:11434` Ollama opcional); a página **Acompanhamento** grava o desfecho das ligações de
-volta no `gold`, que vira dado de treino na próxima execução.
+ordem e termina na auditoria de metadados, que falha se um objeto `gold` ficar sem `COMMENT`,
+ou uma coluna das 31 tabelas e views do contrato de metadados. O bloco acima resume os
+componentes e as portas (`:8501` Streamlit, `:11434` Ollama opcional). A página
+**Acompanhamento** grava o desfecho das ligações em `gold.retorno_ligacao`, e a view
+`gold.fila_semanal_status` mostra o último desfecho de cada contato da fila.
 
 ## O pipeline
 
@@ -84,8 +85,9 @@ registro do MLflow também ficam em `var/`.
 
 Um modelo local de scikit-learn prioriza os clientes com maior chance de comprar em sete
 dias. A **fila semanal** (`gold.fila_semanal`) combina score, carteira atual, motivo e
-produto sugerido para os 200 contatos mais quentes; a página `Acompanhamento` registra o
-desfecho de cada ligação, e esses desfechos viram dado de treino.
+produto sugerido para os 200 contatos mais quentes, e a página `Acompanhamento` registra o
+desfecho de cada ligação. Esse retorno ainda não entra no treino: o alvo do modelo,
+`comprou_em_7d`, vem do histórico de pedidos.
 
 ## Previsão de faturamento
 

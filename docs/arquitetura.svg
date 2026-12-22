@@ -80,7 +80,7 @@
 <text x="693.1999999999999" y="392" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">ml_modelo</text>
 <text x="693.1999999999999" y="408" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">ml_fila</text>
 <text x="693.1999999999999" y="424" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">gold_retorno_ligacao</text>
-<text x="693.1999999999999" y="442" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="normal" fill="#6a6068" text-anchor="middle">↺ vira treino no próximo ciclo</text>
+<text x="693.1999999999999" y="442" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="normal" fill="#6a6068" text-anchor="middle">guarda o desfecho da ligação</text>
 <line x1="782.8" y1="404.0" x2="788.8" y2="404.0" stroke="#9dc0e6" stroke-width="2" stroke-linecap="round"/>
 <path d="M788.8 399.0 L796.8 404.0 L788.8 409.0 Z" fill="#9dc0e6"/>
 <rect x="798.8" y="330" width="175.2" height="148" rx="10" fill="#eef4fb" stroke="#9dc0e6" stroke-width="1.5" opacity="1"/>
@@ -89,6 +89,6 @@
 <text x="886.4" y="376" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="normal" fill="#33404d" text-anchor="middle">auditoria_de_metadado</text>
 <text x="886.4" y="408" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="normal" fill="#6a6068" text-anchor="middle">falha se faltar</text>
 <text x="886.4" y="424" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="normal" fill="#6a6068" text-anchor="middle">COMMENT em objeto</text>
-<text x="886.4" y="440" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="normal" fill="#6a6068" text-anchor="middle">ou coluna gold</text>
+<text x="886.4" y="440" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="normal" fill="#6a6068" text-anchor="middle">ou coluna do contrato</text>
 <text x="500.0" y="504" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" fill="#6a6068" text-anchor="middle">make check  =  pipeline  →  validação  →  testes (pytest)  →  lint (ruff)   ·   CI: GitHub Actions</text>
 </svg>
